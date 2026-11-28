@@ -80,11 +80,33 @@ https://linear-599.frequency.stream/dist/stirr/599/hls/master/playlist.m3u8?chec
 #EXTINF:0 tvg-country="US" tvg-logo="" group-title="United States Sport",SportsGrid
 https://amg00315-sportsgrid-firetv.amagi.tv/playlist.m3u8?checkedby:iptvcat.com
 
-#EXTINF:0 tvg-country="US" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/BeIN_Sports_logo_%28vertical_version%29.svg/500px-BeIN_Sports_logo_%28vertical_version%29.svg.png" group-title="United States Sport",beIN Sports USA (576p)
-https://tvsen6.aynaott.com/beinsports/index.m3u8?checkedby:iptvcat.com
+
+
+#EXTINF:0 tvg-country="US" tvg-logo="" group-title="United States Sport",CBS Sports HQ (1080p) [Geo-blocked]
+https://propee33f9c2.airspace-cdn.cbsivideo.com/index.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="US" tvg-logo="" group-title="United States Sport",Cowboy+ Sports (720p)
+https://a-cdn.klowdtv.com/live3/cowboy_720p/playlist.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="US" tvg-logo="" group-title="United States Sport",DSports 2
+http://45.134.141.161:2200/ARG/DTV_SP2/tracks-v1a1/mono.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="US" tvg-logo="" group-title="United States Sport",Esports Edge (1080p)
+https://linear-1005.frequency.stream/mt/vizio/1005/hls/master/playlist.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="US" tvg-logo="" group-title="United States Sport",MSG SportsZone (720p)
+https://d2a31kzot4f8t3.cloudfront.net/v1/amc_msgsportszone_1/samsungheadend_us/latest/main/hls/playlist.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="US" tvg-logo="" group-title="United States Sport",Fubo Sports Network HD (1080p)
+http://107.167.16.138/fubosportsnetwork/index.m3u8?token=test&checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="US" tvg-logo="https://i.imgur.com/rhIwUcQ.png" group-title="United States Sport",Women's Sports Network (1080p)
+https://womensnetwork-vizio.amagi.tv/playlist.m3u8?checkedby:iptvcat.net
+
 
 #EXTINF:0 tvg-country="US" tvg-logo="" group-title="United States Cartoon",Cartoon Network Latin America North Atlantic (1080p)
 http://45.173.12.70:8000/play/a0fj?checkedby:iptvcat.com
+
 
 
 
