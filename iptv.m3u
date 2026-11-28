@@ -104,17 +104,13 @@ http://45.173.12.70:8000/play/a0fj?checkedby:iptvcat.com
 #EXTINF:0 tvg-country="US" tvg-logo="https://i.imgur.com/gNWg9tl.png" group-title="United States Music",30A Music
 http://30a-tv.com/music.m3u8?checkedby:iptvcat.net
 
-#EXTINF:0 tvg-country="US" tvg-logo="https://i.imgur.com/iBcqT8L.png" group-title="United States Music",3ABN Praise Him Music Network
-https://3abn.bozztv.com/3abn1/PraiseHim/smil:PraiseHim.smil/playlist.m3u8?checkedby:iptvcat.net
-
 #EXTINF:0 tvg-country="US" tvg-logo="" group-title="United States Music",CMC-USA (California Music Channel) (720p)
 https://hwlive.streamingmediahosting.com/14215-live/0_obd393sh/playlist.m3u8?checkedby:iptvcat.net
 
 #EXTINF:0 tvg-country="US" tvg-logo="" group-title="United States Music",California Music Channel
 https://cmc-cmctv-cineverse.amagi.tv/playlist.m3u8?checkedby:iptvcat.net
 
-#EXTINF:0 tvg-country="US" tvg-logo="https://i.imgur.com/iDiGBE3.png" group-title="United States Music",Harmony Gospel Music TV (1080p)
-https://tgn.bozztv.com/watc57/watc57-harmony/watc57-harmony/index.m3u8?checkedby:iptvcat.net
+
 
 
 
