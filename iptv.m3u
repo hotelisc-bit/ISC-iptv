@@ -113,4 +113,43 @@ https://cmc-cmctv-cineverse.amagi.tv/playlist.m3u8?checkedby:iptvcat.net
 
 
 
+#EXTINF:0 tvg-country="RU" tvg-logo="http://online-red.com/images/tv/86.png" group-title="Russian",86 канал (Сургут),Телеканал 86 (Сургут)
+https://sitv.ru/hls/s861024.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="RU" tvg-logo="" group-title="Russian",First Music (Opt-1)
+http://rtmp.one.by:2300/?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="RU" tvg-logo="https://i.imgur.com/D5M4Gjr.png" group-title="Russian",RBK,RU | RBK
+http://e3.online.video.rbc.ru/online2/rbctv_576p/index.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="RU" tvg-logo="" group-title="Russian",Sochi Live HD
+http://serv30.vintera.tv:8081/sochi/sochi_stream/playlist.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="RU" tvg-logo="" group-title="Russian",АРИС 24
+http://serv25.vintera.tv:8081/test/aris/playlist.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="RU" tvg-logo="" group-title="Russian",Астрахань 24
+http://streaming.astrakhan.ru/astrakhan24/tracks-v2a1/index.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="RU" tvg-logo="" group-title="Russian",Астрахань 24 HD
+https://streaming.astrakhan.ru/astrakhan24/tracks-v1a1/mono.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="RU" tvg-logo="" group-title="",Дон 24
+http://rt-sth-rd-htlive.cdn.ngenix.net/hls/CH_R02_DON24/variant.m3u8?version=2&checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="RU" tvg-logo="" group-title="Russian",Евразия (Орск)
+http://infochh.trkeurasia.ru/hlsinfoch/infochhd.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="RU" tvg-logo="http://xn--b1ats.xn--80asehdb/img/logo.png" group-title="Russian",МТВ (Волгоград)
+http://hls.volgograd1vtv.cdnvideo.ru/volgograd1vtv/volgograd1vtv.sdp/playlist.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="RU" tvg-logo="" group-title="Russian",Матур ТВ HD
+http://public.streaming.matur-tv.ru/hls/h264_aac/stream.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="RU" tvg-logo="" group-title="Russian Sport",Астрахань.Ru Sport
+http://streaming.astrakhan.ru/astrakhanrusporthd/tracks-v1a1/index.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="RU" tvg-logo="" group-title="Russian Sport",Астрахань.Ru Sport
+http://streaming.astrakhan.ru/astrakhanrusporthd/tracks-v2a1/index.m3u8?checkedby:iptvcat.net
+
 
