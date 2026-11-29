@@ -167,3 +167,20 @@ https://family-rakuten-tv-pt.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b74
 
 
 
+
+#EXTINF:0 tvg-country="AU" tvg-logo="" group-title="Australia News",Breaking News by LeadStory (1080p)
+https://amg02703-leadstory-leadstory-samsungau-rr75f.amagi.tv/playlist/amg02703-leadstory-leadstory-samsungau/playlist.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="AU" tvg-logo="https://i.imgur.com/HkBec1e.png" group-title="Australia News",News24 Weather
+https://skynewsau-live-premium.akamaized.net/hls/live/2105305/skynewsweather/live_540p.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="AU" tvg-logo="https://i.imgur.com/mzc1nJS.png" group-title="Australia News",News24 World
+https://skynewsau-live-premium.akamaized.net/hls/live/2105306/skynewsextra/live_540p.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="AU" tvg-logo="" group-title="Australia News",ticker News (1080p)
+https://live-hls-7agy.livepush.io/live_abr_cdn/nsitWAl1pTZtwca/emnmZbKZcO8RfwJR/index.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="AU" tvg-logo="https://i.imgur.com/FhMQrJk.png" group-title="Australia Sport",Fox Sports News (1080p)
+https://skynewsau-live-premium.akamaized.net/hls/live/2105307/foxsportsnews/live_1080p.m3u8?checkedby:iptvcat.net
+
+
