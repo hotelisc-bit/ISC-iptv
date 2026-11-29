@@ -184,3 +184,22 @@ https://live-hls-7agy.livepush.io/live_abr_cdn/nsitWAl1pTZtwca/emnmZbKZcO8RfwJR/
 https://skynewsau-live-premium.akamaized.net/hls/live/2105307/foxsportsnews/live_1080p.m3u8?checkedby:iptvcat.net
 
 
+
+
+
+
+#EXTINF:0 tvg-country="AU" tvg-logo="" group-title="Australia Sport",BeIN SPORTS XTRA (1080p) [Geo-blocked]
+https://amg01334-beinsportsllc-beinxtra-samsungau-eiyvc.amagi.tv/playlist/amg01334-beinsportsllc-beinxtra-samsungau/playlist.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="AU" tvg-logo="" group-title="Australia Movies",Action Hollywood Movies (1080p)
+https://amg01076-lightningintern-actionhollywood-samsungau-rs69y.amagi.tv/playlist/amg01076-lightningintern-actionhollywood-samsungau/playlist.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="AU" tvg-logo="" group-title="Australia Movies",MovieSphere (1080p)
+https://amg00353-lionsgatefilmsi-moviesphereaus-samsungau-7qzhf.amagi.tv/playlist/amg00353-lionsgatefilmsi-moviesphereaus-samsungau/playlist.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="AU" tvg-logo="https://i.imgur.com/V6hhtCx.png" group-title="Australia Movies",SBS World Movies [Geo-blocked]
+https://i.mjh.nz/.r/sbs-4syd.m3u8?checkedby:iptvcat.net
+
+#EXTINF:0 tvg-country="AU" tvg-logo="https://framerusercontent.com/images/mqfJ18x4jYe0GbZUbxSHsbnWU.png?scale-down-to=512" group-title="Australia Movies",Zee Bollymovies Australia (1080p) [Geo-blocked]
+https://amg17931-zee-amg17931c8-samsung-au-8871.playouts.now.amagi.tv/playlist.m3u8?checkedby:iptvcat.net
+
